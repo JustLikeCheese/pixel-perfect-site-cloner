@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel Perfect Site Cloner"
+  short_description: "Clone websites using browser evidence and screenshot parity."
+  default_prompt: "Use $pixel-perfect-site-cloner to recreate this website until local and source screenshots match."
